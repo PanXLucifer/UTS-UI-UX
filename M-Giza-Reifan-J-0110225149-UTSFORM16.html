@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Form Booking Ruangan</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <form class="form-container">
+      <fieldset>
+        <legend> Booking Ruangan</legend>
+
+        <label>Nama Peminjam :</label>
+        <input type="text" name="nama_peminjam" placeholder="Masukkan nama anda"><br>
+
+        <label>Nama Ruangan :</label>
+        <select name="nama_ruangan">
+          <option value="">-- Pilih Ruangan --</option>
+          <option>Aula Cendrawasih</option>
+          <option>Ruang Serbaguna</option>
+          <option>Lab Komputer</option>
+        </select><br>
+
+        <label>Deskripsi Kegiatan :</label><br>
+        <textarea name="deskripsi" rows="4" placeholder="Tuliskan deskripsi kegiatan"></textarea><br>
+
+        <label>Fasilitas Tambahan :</label>
+        <div class="checkbox-group">
+          <label><input type="checkbox" value="Sound System"> Sound System</label>
+          <label><input type="checkbox" value="Wifi"> Wifi</label>
+          <label><input type="checkbox" value="Layar Besar"> Layar Besar</label>
+          <label><input type="checkbox" value="Katering"> Katering</label>
+        </div>
+
+        <label>Tanggal Pinjam :</label>
+        <input type="date" name="tanggal"><br>
+
+        <label>Kontak Person :</label>
+        <input type="text" name="kontak" placeholder="Nama kontak"><br>
+
+        <label>Telpon/HP :</label>
+        <input type="text" name="telepon" placeholder="Nomor telepon"><br>
+
+        <label>Email :</label>
+        <input type="email" name="email" placeholder="email@contoh.com"><br>
+
+        <div class="buttons">
+          <input type="submit" value="Submit">
+          <input type="reset" value="Reset">
+        </div>
+      </fieldset>
+    </form>
+  </div>
+</body>
+</html>
